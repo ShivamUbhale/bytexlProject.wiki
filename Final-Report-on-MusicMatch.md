@@ -250,12 +250,4 @@ The app uses a similarity algorithm (or a Spotify API integration) to compare us
 
 MusicMatch is a unique dating app that emphasizes the power of music in bringing people together. It offers a simple, intuitive interface with strong backend functionality, ensuring a smooth user experience for matching and chatting.
 
----
 
-This documentation provides an overview of the app's features, setup, and functionality. Future improvements will continue to enhance user interaction and matching efficiency.
-
---- 
-
-### End of Document
-
-Feel free to update or expand upon any section as the app evolves.
